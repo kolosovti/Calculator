@@ -1,0 +1,17 @@
+{
+  "name": "Calculator.Presentation",
+  "references": [
+    "Calculator.Core",
+    "Shared.Dialogs",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
